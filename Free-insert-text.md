@@ -12,9 +12,9 @@ $freeFile = $excel->fileName("free.xlsx")
     ->header(['name', 'age']);
 
 
-for ($a = 0; $a < 10; $a++) {
-    $textFile->insertText($a+1, 0, 'vikin');
-    $textFile->insertText($a+1, 1, 10);
+for ($index = 0; $index < 10; $index++) {
+    $textFile->insertText($index+1, 0, 'vikin');
+    $textFile->insertText($index+1, 1, 10);
 }
 
 $freeFile->output();
