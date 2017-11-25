@@ -11,8 +11,7 @@ insertImage(int $row, int $column, string $localImagePath)
 ```php
 $excel = new \Vtiful\Kernel\Excel($config);
 
-$freeFile = $excel->fileName("free.xlsx")
-    ->header(['name', 'age']);
+$freeFile = $excel->fileName("free.xlsx");
 
 $freeFile->insertImage(5, 0, '/vagrant/ASW-G-66.jpg');
 
