@@ -1,3 +1,12 @@
+### Grammar
+
+```php
+autoFilter(string $scope);
+```
+> `scope` format is `star:end`
+
+### Examples
+
 ```php
 $excel->fileName("test.xlsx")
         ->header(['name', 'age'])
