@@ -1,4 +1,4 @@
-Let's start by creating a simple spreadsheet using `PHP` and the `php-excel-woiter extension`.
+Let's start by creating a simple spreadsheet using `PHP` and the `php-excel-writer extension`.
 
 Say that we have some data on monthly outgoings that we want to convert into an Excel XLSX file:
 
