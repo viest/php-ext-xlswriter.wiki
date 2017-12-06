@@ -12,7 +12,7 @@ Say that we have some data on monthly outgoings that we want to convert into an 
 To do that we can start with a small program like the following:
 
 ```php
-$config = ['path' => '/home/viest/'];
+$config = ['path' => '/home/viest'];
 
 $excel = new \Vtiful\Kernel\Excel($config);
 
