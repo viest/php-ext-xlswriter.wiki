@@ -1,7 +1,7 @@
 #### Grammar
 
 ```php
-insertText(int $row, int $column, string|int|double $data)
+insertText(int $row, int $column, string|int|double $data[, string $format])
 ```
 
 #### Examples
@@ -14,7 +14,7 @@ $freeFile = $excel->fileName("free.xlsx")
 
 for ($index = 0; $index < 10; $index++) {
     $textFile->insertText($index+1, 0, 'vikin');
-    $textFile->insertText($index+1, 1, 10);
+    $textFile->insertText($index+1, 1, 1000, '#,##0');
 }
 
 $freeFile->output();
