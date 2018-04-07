@@ -13,13 +13,13 @@ $boldStyle = \Vtiful\Kernel\Format::italic($resourceHandle);
 ##### Grammar
 
 ```php
-bold(resource $resourchHandle, Format::const style)
+underline(resource $resourchHandle, Format::const style)
 ```
 
 ##### Examples
 
 ```php
-$boldStyle = \Vtiful\Kernel\Format::bold($resourceHandle, Format::UNDERLINE_SINGLE);
+$boldStyle = \Vtiful\Kernel\Format::underline($resourceHandle, Format::UNDERLINE_SINGLE);
 ```
 ##### Style 
 
