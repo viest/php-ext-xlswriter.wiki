@@ -10,18 +10,18 @@ $boldStyle = \Vtiful\Kernel\Format::italic($resourceHandle);
 ```
 ### Underline
 
-#### Grammar
+##### Grammar
 
 ```php
 bold(resource $resourchHandle, Format::const style)
 ```
 
-#### Examples
+##### Examples
 
 ```php
 $boldStyle = \Vtiful\Kernel\Format::bold($resourceHandle, Format::UNDERLINE_SINGLE);
 ```
-#### Style 
+##### Style 
 
 ```php
 Format::UNDERLINE_SINGLE;
