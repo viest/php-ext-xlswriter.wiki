@@ -6,7 +6,7 @@ $boldStyle = \Vtiful\Kernel\Format::bold($resourceHandle);
 ### Italic
 
 ```php
-$boldStyle = \Vtiful\Kernel\Format::italic($resourceHandle);
+$italicStyle = \Vtiful\Kernel\Format::italic($resourceHandle);
 ```
 ### Underline
 
@@ -19,7 +19,7 @@ underline(resource $resourchHandle, Format::const style)
 ##### Examples
 
 ```php
-$boldStyle = \Vtiful\Kernel\Format::underline($resourceHandle, Format::UNDERLINE_SINGLE);
+$underlineStyle = \Vtiful\Kernel\Format::underline($resourceHandle, Format::UNDERLINE_SINGLE);
 ```
 ##### Style 
 
