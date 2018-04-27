@@ -52,4 +52,4 @@ cd php-ext-excel-export
 phpize && ./configure
 make && make install
 ```
-add the `extension=excel_writer.so` to `php.ini` file.
+add the `extension=xlswriter.so` to `php.ini` file.
