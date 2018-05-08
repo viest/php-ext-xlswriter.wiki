@@ -1,7 +1,7 @@
 ### Grammar
 
 ```php
-setRow(double $height, string $range[, resource $format]);
+setRow(string $range, double $height [, resource $format]);
 ```
 
 ### Examples
