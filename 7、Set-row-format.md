@@ -1,7 +1,7 @@
 ### Grammar
 
 ```php
-setRow(resourch $format, string $range[, double $height]);
+setRow(double $height, string $range[, resource $format]);
 ```
 
 ### Examples
@@ -17,6 +17,6 @@ $boldStyle = \Vtiful\Kernel\Format::bold($fileHandle);
 
 $fileObject->header(['name', 'age'])
     ->data([['viest', 21]])
-    ->setRow($boldStyle, 'A1')
+    ->setRow('A1', 20, $boldStyle)
     ->output();
 ```
