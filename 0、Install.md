@@ -1,4 +1,4 @@
-#### 1、Install the dependencies
+## 1、Install the dependencies
 
 #### Ubuntu
 
@@ -42,7 +42,19 @@ PHP_BUILD_PATH\deps\MSVCLibXlsxWriter\LibXlsxWriterProj\[x64|x86]\Release
 
 Add the lib path to the `LIB` environment variable.
 
-#### 2、Get the source code via Git
+## 2、Install Extension
+
+### Recommended Way
+
+```bash
+// Unix
+pecl install xlswriter
+
+// Windows Download DLL
+https://pecl.php.net/package/xlswriter
+```
+
+### Compiling
 
 ##### Unix
 
