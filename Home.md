@@ -16,6 +16,7 @@ $config = ['path' => '/home/viest'];
 
 $excel = new \Vtiful\Kernel\Excel($config);
 
+// fileName automatically creates a worksheet where you can automatically use the second argument to name the worksheet, or you can choose to ignore the second argument
 $filePath = $excel->fileName('tutorial01.xlsx', 'sheet1')
     ->header(['Item', 'Cost'])
     ->data([
