@@ -16,7 +16,7 @@ $config = ['path' => '/home/viest'];
 
 $excel = new \Vtiful\Kernel\Excel($config);
 
-$filePath = $excel->fileName('tutorial01.xlsx')
+$filePath = $excel->fileName('tutorial01.xlsx', 'sheet1')
     ->header(['Item', 'Cost'])
     ->data([
         ['Rent', 1000],
