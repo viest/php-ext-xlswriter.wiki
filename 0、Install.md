@@ -4,14 +4,12 @@
 
 ```bash
 sudo apt-get install -y zlib1g-dev
-
-git clone https://github.com/jmcnamara/libxlsxwriter.git && cd libxlsxwriter && make && sudo make install
 ```
 
 #### Mac
 
 ```bash
-brew install libxlsxwriter
+brew install zlib
 ```
 
 #### Windows
@@ -21,24 +19,13 @@ brew install libxlsxwriter
 ```bash
 cd PHP_BUILD_PATH/deps
 
-git clone --recursive https://github.com/jmcnamara/MSVCLibXlsxWriter.git
+DownloadFile http://zlib.net/zlib-1.2.11.tar.gz
+7z x zlib-1.2.11.tar.gz > NUL
+7z x zlib-1.2.11.tar > NUL
+cd zlib-1.2.11
+cmake -G "Visual Studio 14 2015" -DCMAKE_BUILD_TYPE="Release" -DCMAKE_C_FLAGS_RELEASE="/MT"
+cmake --build . --config "Release"
 ```
-
-To build the DLL of the library open the LibXlsxWriterProj/LibXlsxWriter.sln project in MS Visual Studio and build the solution using the "Build -> Build Solution" menu item.
-
-In the default configuration this will build an x64 debug LibXlsxWriter .lib and .dll in:
-
-```bash
-PHP_BUILD_PATH\deps\MSVCLibXlsxWriter\LibXlsxWriterProj\[x64|x86]\Debug
-
-# or
-
-PHP_BUILD_PATH\deps\MSVCLibXlsxWriter\LibXlsxWriterProj\[x64|x86]\Release
-```
-
-32Bit: Copy .dll files to c:\Windows\System32\
-
-64Bit: Same thing
 
 Add the lib path to the `LIB` environment variable.
 
