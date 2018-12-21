@@ -41,7 +41,7 @@ align(resource $resourchHandle, Format::const ...$style)
 ##### Examples
 
 ```php
-$underlineStyle = \Vtiful\Kernel\Format::align($resourceHandle, Format::FORMAT_ALIGN_CENTER, Format:: FORMAT_ALIGN_VERTICAL_CENTER);
+$underlineStyle = \Vtiful\Kernel\Format::align($resourceHandle, Format::FORMAT_ALIGN_CENTER, Format::FORMAT_ALIGN_VERTICAL_CENTER);
 ```
 ##### Style 
 
