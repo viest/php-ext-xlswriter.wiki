@@ -1,12 +1,14 @@
 ### Bold
 
 ```php
-$boldStyle = \Vtiful\Kernel\Format::bold($resourceHandle);
+$format    = new \Vtiful\Kernel\Format($fileHandle);
+$boldStyle = $format->bold()->toResource();
 ```
 ### Italic
 
 ```php
-$italicStyle = \Vtiful\Kernel\Format::italic($resourceHandle);
+$format      = new \Vtiful\Kernel\Format($fileHandle);
+$italicStyle = $format->italic()->toResource();
 ```
 ### Underline
 
@@ -19,7 +21,8 @@ underline(resource $resourchHandle, Format::const $style)
 ##### Examples
 
 ```php
-$underlineStyle = \Vtiful\Kernel\Format::underline($resourceHandle, Format::UNDERLINE_SINGLE);
+$format         = new \Vtiful\Kernel\Format($fileHandle);
+$underlineStyle = $format->underline(Format::UNDERLINE_SINGLE)->toResource();
 ```
 ##### Style 
 
@@ -41,7 +44,10 @@ align(resource $resourchHandle, Format::const ...$style)
 ##### Examples
 
 ```php
-$underlineStyle = \Vtiful\Kernel\Format::align($resourceHandle, Format::FORMAT_ALIGN_CENTER, Format::FORMAT_ALIGN_VERTICAL_CENTER);
+$format     = new \Vtiful\Kernel\Format($fileHandle);
+$alignStyle = $format
+                ->align(Format::FORMAT_ALIGN_CENTER, Format::FORMAT_ALIGN_VERTICAL_CENTER)
+                ->toResource();
 ```
 ##### Style 
 
